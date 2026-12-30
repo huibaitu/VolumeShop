@@ -1,8 +1,17 @@
-VolumeShop
-========================
-![Version](https://img.shields.io/badge/version-1.7.0-blue.svg) ![VTK](https://img.shields.io/badge/VTK-9.1.0-blue.svg) ![ITK](https://img.shields.io/badge/ITK-5.1.0-blue.svg) ![Qt](https://img.shields.io/badge/Qt-5.15.2-blue.svg) ![Downloads](https://img.shields.io/github/downloads/huibaitu/VolumeShop/total)
+# VolumeShop — 医学影像浏览、三维重建与测量标注软件
 
-[![Build Status](https://dev.azure.com/HuiBaiTu/VolumeShop/_apis/build/status/cylhf.VolumeShop?branchName=master)](https://dev.azure.com/HuiBaiTu/VolumeShop/_build/latest?definitionId=2&branchName=master)
+> 免费桌面工具，拖入 DICOM 目录即可浏览序列、多平面重建（MPR）、3D 体绘制、测量与标注；中英文界面，支持在线更新。
+
+[![Version](https://img.shields.io/github/v/release/huibaitu/VolumeShop?sort=semver)](https://github.com/huibaitu/VolumeShop/releases/latest)
+[![Windows](https://img.shields.io/badge/Windows-10%2F11%20%7C%20Win7%20(1.6.1)-0078d4.svg)](https://volumeshop.cn/zh/download/)
+[![Linux](https://img.shields.io/badge/Linux-1.6.1-3f8624.svg)](https://github.com/huibaitu/VolumeShop/releases/download/v1.6.1/VolumeShop-1.6.1-Linux-x86_64.tar.gz)
+[![Website](https://img.shields.io/badge/website-volumeshop.cn-1a73e8.svg)](https://volumeshop.cn/)
+
+**下载安装**：[GitHub Release 最新版](https://github.com/huibaitu/VolumeShop/releases/latest) ｜ [官网中文下载页](https://volumeshop.cn/zh/download/) ｜ [Win7 用 v1.6.1](https://github.com/huibaitu/VolumeShop/releases/tag/v1.6.1)
+
+**语言**：[README.md（首页 · 中文优先 + English Quick Start）](README.md) ｜ [English Manual](https://volumeshop.cn/en/documentation/) ｜ [官网中文文档](https://volumeshop.cn/zh/documentation/)
+
+---
 
 ## 概述
 

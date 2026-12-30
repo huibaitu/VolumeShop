@@ -1,8 +1,79 @@
-VolumeShop
-========================
-[![Version](https://img.shields.io/github/v/release/huibaitu/VolumeShop?sort=semver)](https://github.com/huibaitu/VolumeShop/releases/latest) ![VTK](https://img.shields.io/badge/VTK-9.7.2-blue.svg) ![ITK](https://img.shields.io/badge/ITK-5.1.0-blue.svg) ![Qt](https://img.shields.io/badge/Qt-5.15.2-blue.svg) ![Downloads](https://img.shields.io/github/downloads/huibaitu/VolumeShop/total)
+# VolumeShop — 医学影像浏览、三维重建与测量标注软件
 
-[![Build Status](https://dev.azure.com/HuiBaiTu/VolumeShop/_apis/build/status/cylhf.VolumeShop?branchName=master)](https://dev.azure.com/HuiBaiTu/VolumeShop/_build/latest?definitionId=2&branchName=master)
+> 免费桌面工具，拖入 DICOM 目录即可浏览序列、多平面重建（MPR）、3D 体绘制、测量与标注；中英文界面，支持在线更新。
+> 面向高校与医院的医学影像、生物医学工程科研与教学场景。
+
+[![Version](https://img.shields.io/github/v/release/huibaitu/VolumeShop?sort=semver)](https://github.com/huibaitu/VolumeShop/releases/latest)
+[![Windows](https://img.shields.io/badge/Windows-10%2F11%20%7C%20Win7%20(1.6.1)-0078d4.svg)](https://volumeshop.cn/zh/download/)
+[![Linux](https://img.shields.io/badge/Linux-1.6.1-3f8624.svg)](https://github.com/huibaitu/VolumeShop/releases/download/v1.6.1/VolumeShop-1.6.1-Linux-x86_64.tar.gz)
+[![C++ / Qt / VTK / ITK](https://img.shields.io/badge/C%2B%2B-Qt%205.15%20%7C%20VTK%209.7%20%7C%20ITK%205.1-blue.svg)](https://volumeshop.cn/zh/about/)
+[![Downloads](https://img.shields.io/github/downloads/huibaitu/VolumeShop/total)](https://github.com/huibaitu/VolumeShop/releases)
+[![Website](https://img.shields.io/badge/website-volumeshop.cn-1a73e8.svg)](https://volumeshop.cn/)
+
+## 下载与安装
+
+| 平台 | 安装包 | 说明 |
+|---|---|---|
+| **Windows 10 / 11（推荐）** | [GitHub Release 最新版 MSI](https://github.com/huibaitu/VolumeShop/releases/latest) · [官网镜像](https://volumeshop.cn/zh/download/) | 当前 v1.9.5，约 38.7 MiB，双击安装即可；内置在线更新 |
+| Windows 7 | [v1.6.1 下载页](https://github.com/huibaitu/VolumeShop/releases/tag/v1.6.1) | Win7 请固定使用 1.6.1，具体资产见该 Release |
+| Linux x86_64 | [v1.6.1 tar.gz](https://github.com/huibaitu/VolumeShop/releases/download/v1.6.1/VolumeShop-1.6.1-Linux-x86_64.tar.gz) | 最新 Linux 构建仍为 1.6.1 |
+
+**三步开始**：安装 → 把 DICOM 文件夹直接拖进窗口（或右键「用 VolumeShop 打开」、双击 `.dcm`）→ 切换上方标签浏览、重建、测量与标注。安装后 Windows 资源管理器会自动显示 DICOM 文件缩略图预览。
+
+## 界面一览
+
+| 主界面 | 多平面重建（MPR） |
+|---|---|
+| [![主界面](https://volumeshop.cn/images/main.jpg)](https://volumeshop.cn/images/main.jpg) | [![MPR](https://volumeshop.cn/images/mpr.jpg)](https://volumeshop.cn/images/mpr.jpg) |
+
+| 三维体绘制（3D） | 测量与标注 |
+|---|---|
+| [![3D 重建](https://volumeshop.cn/images/3d_view.jpg)](https://volumeshop.cn/images/3d_view.jpg) | [![测量与标注](https://volumeshop.cn/images/measure.jpg)](https://volumeshop.cn/images/measure.jpg) |
+
+## 核心功能
+
+| 类别 | 能力 |
+|---|---|
+| **导入与管理** | 拖拽 / 右键 / 双击 / 打开目录 / 追加目录；按患者—检查—序列组织；DICOM 数据库；`.dcm` 缩略图预览 |
+| **图像浏览** | 窗宽窗位、缩放/平移/旋转/翻转、电影播放（Cine）、多窗口与系列同步、平铺、DICOM Tag 查看、截图 |
+| **重建与投影** | 多平面重建（MPR）、最大/最小/平均密度投影（MIP / MinIP / AIP）、3D 体绘制、颜色与不透明度映射、三维裁剪 |
+| **测量与标注** | 长度、角度、Cobb 角、面积、 Deviation、箭头/文字/铅笔等标记，可跨图像/窗口/序列复制 |
+| **导出与体验** | 导出图像与图像序列；中英文界面、深色/浅色主题、全屏模式、在线检查更新 |
+
+## 文档与链接
+
+- **官网**：<https://volumeshop.cn>（[中文](https://volumeshop.cn/zh/) / [English](https://volumeshop.cn/en/)）
+- **使用文档**：[中文手册](https://volumeshop.cn/zh/documentation/) ｜ [English Manual](https://volumeshop.cn/en/documentation/) ｜ [本仓库中文版 README_CN.md](README_CN.md)
+- **更新日志**：[中文](https://volumeshop.cn/zh/changelog/) ｜ [English](https://volumeshop.cn/en/changelog/)
+- **下载页**：<https://volumeshop.cn/zh/download/>
+
+## 引用 VolumeShop
+
+如在论文或报告中用到 VolumeShop，可用以下 BibTeX：
+
+```bibtex
+@software{volumeshop,
+  author = {HuiBaiTu},
+  title  = {VolumeShop: Medical Image Essential Software},
+  year   = {2026},
+  version = {1.9.5},
+  url    = {https://volumeshop.cn}
+}
+```
+
+---
+
+## English Quick Start
+
+VolumeShop is a free Windows desktop application for viewing, managing, reconstructing and annotating DICOM medical images. Drag and drop a DICOM folder into the window to get started.
+
+- **Download**: [Latest Windows MSI (GitHub Release)](https://github.com/huibaitu/VolumeShop/releases/latest) · [Official mirror](https://volumeshop.cn/en/download/) · [Linux 1.6.1](https://github.com/huibaitu/VolumeShop/releases/download/v1.6.1/VolumeShop-1.6.1-Linux-x86_64.tar.gz)
+- **Features**: DICOM series browsing, window/level, multi-window & series sync, MPR, MIP/MinIP/AIP, 3D volume rendering with color/opacity presets, length/angle/Cobb angle measurement, image annotation and export.
+- **Documentation**: [Online English manual](https://volumeshop.cn/en/documentation/) · [中文手册](https://volumeshop.cn/zh/documentation/) · [README_CN.md](README_CN.md)
+- **Built with**: C++ / Qt 5.15.2 / VTK 9.7.2 / ITK 5.1.0
+
+<details>
+<summary><b>Full English User Manual (original detailed documentation)</b></summary>
 
 ## Overview
 
@@ -531,3 +602,5 @@ In MIP / MinIP / AIP mode you can drag the boundary lines on either side of the 
 | Left click | Select a mark; with the text tool, add text at that position |
 | Drag a control point | Change the shape and size of the selected mark |
 | Right-click a mark | Open the popup menu for the mark (delete, and so on) |
+
+</details>
