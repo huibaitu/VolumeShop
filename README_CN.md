@@ -9,7 +9,7 @@
 
 **下载安装**：[GitHub Release 最新版](https://github.com/huibaitu/VolumeShop/releases/latest) ｜ [官网中文下载页](https://volumeshop.cn/zh/download/) ｜ [Win7 用 v1.6.1](https://github.com/huibaitu/VolumeShop/releases/tag/v1.6.1)
 
-**语言**：[README.md（首页 · 中文优先 + English Quick Start）](README.md) ｜ [English Manual](https://volumeshop.cn/en/documentation/) ｜ [官网中文文档](https://volumeshop.cn/zh/documentation/)
+**语言**：[README.md（首页 · 英文优先入口 + 中文简介）](README.md) ｜ [English Manual](https://volumeshop.cn/en/documentation/) ｜ [官网中文文档](https://volumeshop.cn/zh/documentation/)
 
 ---
 
